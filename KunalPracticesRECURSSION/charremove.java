@@ -1,6 +1,6 @@
 public class charremove {
     public static void main(String[] args) {
-        String s = "baccad";
+        String s = "bacd";
         System.out.println(recursion(s, 0, ""));
         
     }
